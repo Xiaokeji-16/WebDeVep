@@ -1,0 +1,41 @@
+body {
+    background: url(../img/terraria-map-sunny-580x334.jpg) no-repeat 0 0/100%;
+}
+.head {
+    width: 892px;
+    height: 55px;
+    line-height: 55px;
+    background-color: #7a5c4c;
+    color: #d8c5b0;
+    margin: 0 auto;
+    margin-top: 147px; 
+    border-left: none;
+    border-right: none;
+    position: relative;
+}
+.head nav a {
+    float: left;
+    width: 95px;
+    height: 55px;
+    text-align: center;
+    box-sizing: border-box;
+    border-top: none;
+    border-bottom: none;
+    border: 1px solid #3f2a22;
+}
+.head nav a:nth-child(4) {
+    margin-right: 132px;
+}
+.head .logo{
+    position: absolute;
+    width: 132px;
+    height: 90px;
+    /* background: url(../img/Screenshot\ 2025-07-17\ at\ 21.09.58.png) no-repeat; */
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: -40;
+}
+.head .logo h1 {
+    display: none;
+}

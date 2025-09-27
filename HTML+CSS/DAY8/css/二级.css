@@ -1,0 +1,55 @@
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.head {
+    background-color: #e3e4e5;
+    color: #000;
+    height: 40px;
+    line-height: 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+/* >表示只选中子元素 */
+.head .ul>li{
+    float: left;
+    margin: 0 20px;
+    width: 100px;
+    text-align: center;
+    height: 40px;
+    box-sizing: border-box;
+    position: relative;
+}
+.head .ul>li .submenu {
+    text-align: left;
+    line-height: 1.5;
+    width: 300px;
+    /* 不生成盒子 */
+    display: none;
+    border: 2px solid #ccc;
+    box-sizing: border-box;
+    position: absolute;
+    right: -40px;
+    background-color: #fff;
+}
+.head .ul>li:hover {
+    border: 2px solid #ccc;
+    border-bottom: none;
+    line-height: 38px;
+    background-color: #fff;
+}
+.head .ul>li:hover .submenu {
+    display: block;
+}
+.head .ul>li:hover::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #fff;
+    bottom: -2px;
+    left: 0;
+}

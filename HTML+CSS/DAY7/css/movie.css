@@ -1,0 +1,109 @@
+body{
+    color: #333;
+}
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.main {
+    line-height: 1.5;
+}
+.main .nav {
+    height: 60px;
+    background-color: #47464a;
+    color: #999;
+    text-align: center;
+    /* 行高等于高度 */
+    line-height: 60px; 
+}
+.main .nav a {
+    margin: 0 38px;
+}
+.main .nav a:hover {
+    color: #fff;
+}
+.main .nav a.selected {
+    color: #ef4238;
+}
+.main .container {
+    width: 1120px;
+    margin: 0 auto;
+}
+.main .container .choose {
+    border: 1px solid #e5e5e5;
+    margin: 40px 0;
+    font-size: 14px;
+    padding: 0 30px;
+}
+.main .container .choose .catagory {
+    margin: 1em 0;
+    border-bottom: 1px dotted #e5e5e5;
+}
+.main .container .choose .catagory.no-line {
+    border: none;
+}
+.main .container .choose .catagory .left {
+    float: left;
+    width: 60px;
+    text-align: right;
+    color: #999;
+    line-height: 30px;
+}
+.main .container .choose .catagory .right {
+    float: left;
+    width: 990px;
+}
+.main .container .choose .catagory .right li {
+    float: left;
+    margin: 0 9px;
+    line-height: 30px;
+    padding: 0 6px;
+}
+.main .container .choose .catagory .right li:hover {
+    color: #ef4238;
+}
+.main .container .choose .catagory .right li.selected {
+    background-color: #ef4238;
+    color: white;
+    /* CSS3 圆角边框 */
+    border-radius: 15px;
+}
+.main .container .movies{
+    width: 1120px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.main .container .movies .name {
+    float: left;
+    width: 200px;
+    margin-right: 24px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+/* 伪类选择器 */
+.main .container .movies .name:nth-child(5n){
+    margin-right: 0;
+}
+.main .container .movies .name .poster img {
+    width: 160px;
+    margin: 0 auto;
+}
+.main .container .movies .name .movie {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+    margin-top: 10px;
+}
+.main .container .movies .name .score {
+    color: #ffb400;
+    text-align: center;
+    text-decoration: 2em solid;
+    line-height: 2.5;
+    font-style: italic;
+    margin-top: 10px;
+}
+.main .container .movies .name .score::first-letter {
+    font-size: 1.5em;
+}

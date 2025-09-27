@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .single .radio {
+            width: 12px;
+            height: 12px;
+            border: 1px solid #999;
+            border-radius: 50%;
+            cursor: pointer;
+            display: inline-block;
+        }
+        .single input:checked+.radio {
+            border-color: #008c8c;
+        }
+        .single input:checked~span {
+            color:#008c8c;
+        }
+        .single input:checked+.radio::after {
+            content: "";
+            display: block;
+            width: 5px;
+            height: 5px;
+            background-color: #008c8c;
+            margin-left: 3.5px;
+            margin-top: 3.5px;
+            border-radius: 50%;
+        }
+        .single input[type="radio"] {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <p>
+        select your gender:
+        <label class="single">
+            <input name="gender" type="radio">
+            <span class="radio"></span>
+            <span>male</span>
+        </label>
+        <label class="single">
+            <input name="gender" type="radio">
+            <span class="radio"></span>
+            <span>female</span>
+        </label>
+    </p>
+</body>
+</html>

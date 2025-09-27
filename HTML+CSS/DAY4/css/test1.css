@@ -1,0 +1,41 @@
+/* *{
+    color:#008c8c
+} */
+
+/* 选中所有具有herf属性的元素 */
+/* [href]{
+    color: red
+} */
+
+/* 根据属性名和属性值选中元素 */
+/* [href="https://terraria.org"]{
+    color:brown
+} */
+
+/* 选中鼠标悬停时的a元素 */
+/* a:hover{
+    color:aquamarine
+} */
+
+/* 选择鼠标按下时的a元素 */
+/* a:active{
+    color:beige
+} */
+
+/* a:link {
+    color:chartreuse;
+}
+
+a:visited {
+    color:chocolate;
+} */
+
+span::before{
+    content: "《";
+    color:gray
+}
+
+span::after{
+    content: "》";
+    color:gray
+}
